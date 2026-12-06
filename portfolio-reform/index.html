@@ -452,6 +452,30 @@ footer.sw{padding-top:90px}
 .contact::after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:linear-gradient(90deg,rgba(21,18,15,.35),rgba(31,27,23,.82) 35%,rgba(31,27,23,.82) 65%,rgba(21,18,15,.35)),url(img/brush.jpg) left center/50% auto no-repeat,url(img/house4.jpg) right center/50% auto no-repeat;opacity:.22;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 22%,#000 78%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 22%,#000 78%,transparent 100%)}
 .contact>.wrap{position:relative;z-index:1}
 @media (max-width:768px){.contact::after{background:linear-gradient(rgba(31,27,23,.7),rgba(31,27,23,.7)),url(img/house4.jpg) center/cover no-repeat}}
+
+/* story: colour + motion */
+#story{position:relative;overflow:hidden;background:linear-gradient(115deg,#fff6ea 0%,#fde6d3 52%,#f8d2bb 100%)}
+#story::before{content:"";position:absolute;right:-140px;top:50%;width:640px;height:640px;margin-top:-330px;border-radius:50%;background:var(--shu);opacity:.9;animation:stFloat 9s ease-in-out infinite alternate}
+#story::after{content:"";position:absolute;left:-120px;bottom:-160px;width:380px;height:380px;border-radius:50%;background:#f3b98c;opacity:.55;animation:stFloat 11s ease-in-out infinite alternate-reverse}
+@keyframes stFloat{from{transform:translate(0,0) scale(1)}to{transform:translate(-26px,-22px) scale(1.06)}}
+#story .story{position:relative;z-index:1}
+#story .story.reveal{opacity:1;transform:none}
+#story .story h2 span{opacity:0;transform:translateX(-34px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+#story .story.on h2 span:nth-child(1){opacity:1;transform:none;transition-delay:.1s}
+#story .story.on h2 span:nth-child(3){opacity:1;transform:none;transition-delay:.5s}
+#story .story.on h2 span:nth-child(5){opacity:1;transform:none;transition-delay:.9s}
+#story .story h2 .accent{color:var(--ink);background:linear-gradient(transparent 58%,rgba(193,58,44,.32) 58%) no-repeat 0 0/0% 100%;transition:opacity .9s ease .9s,transform .9s ease .9s,background-size 1.1s ease 1.6s}
+#story .story.on h2 .accent{background-size:100% 100%;color:var(--shu)}
+#story .story p{opacity:0;transform:translateY(18px);transition:opacity .9s ease 1.3s,transform .9s ease 1.3s}
+#story .story p+p{transition-delay:1.6s}
+#story .story.on p{opacity:1;transform:none}
+#story .story-photos{position:relative;gap:34px;padding:0 18px 18px 0}
+#story .story-photos img{position:relative;box-shadow:14px 14px 0 var(--gold);clip-path:inset(0 100% 0 0);transition:clip-path 1.2s cubic-bezier(.2,.7,.2,1) .5s,transform .6s ease}
+#story .story-photos img+img{box-shadow:14px 14px 0 #fff;clip-path:inset(0 0 0 100%);transition-delay:1s;margin-left:26px}
+#story .story.on .story-photos img{clip-path:inset(0 0 0 0)}
+#story .story-photos img:hover{transform:translateY(-6px) rotate(-.6deg)}
+@media (max-width:900px){#story::before{width:380px;height:380px;right:-120px;margin-top:0;top:55%}#story .story-photos img+img{margin-left:0}}
+@media (prefers-reduced-motion:reduce){#story::before,#story::after{animation:none}#story .story h2 span,#story .story p,#story .story-photos img{opacity:1;transform:none;clip-path:none;transition:none}}
 </style>
 </head>
 <body>
