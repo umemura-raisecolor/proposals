@@ -592,9 +592,13 @@ footer.sw{padding-top:90px}
 #points::after,#service::after,#works::after,#flow::after,#points>.wrap::before,#works>.wrap::before,#service>.wrap::before,#flow>.wrap::before,.contact>.wrap::before,.contact>.wrap::after,.point::after,#story::after,#greeting::after{display:none!important}
 #story::before{display:none!important}
 .gt-circle{background:var(--shu)!important;opacity:.88!important}
-/* big circle straddling story / reason boundary */
-#points::after{display:block!important;left:-110px!important;right:auto!important;top:-170px!important;width:300px!important;height:300px!important;background:#e9965a!important;opacity:.9!important;z-index:3!important;animation:uFloat 9s ease-in-out infinite alternate}
-@media (max-width:900px){#points::after{width:190px;height:190px;top:-110px;left:-40px}}
+/* one white circle on every section boundary */
+#points::after,#service::after,#works::after,#greeting::after,#flow::after,#contact::after{content:""!important;display:block!important;position:absolute!important;top:-230px!important;width:300px!important;height:300px!important;border-radius:50%!important;background:#fffdf8!important;opacity:1!important;z-index:3!important;pointer-events:none;animation:uFloat 9s ease-in-out infinite alternate!important}
+#points::after,#works::after,#flow::after{left:-90px!important;right:auto!important}
+#service::after,#greeting::after,#contact::after{right:-90px!important;left:auto!important}
+#works::after{animation-duration:11s!important}#greeting::after{animation-duration:10s!important}
+@media (max-width:900px){#points::after,#service::after,#works::after,#greeting::after,#flow::after,#contact::after{width:170px!important;height:170px!important;top:-120px!important}#points::after,#works::after,#flow::after{left:-60px!important}#service::after,#greeting::after,#contact::after{right:-60px!important}}
+@media (prefers-reduced-motion:reduce){#points::after,#service::after,#works::after,#greeting::after,#flow::after,#contact::after{animation:none!important}}
 </style>
 </head>
 <body>
