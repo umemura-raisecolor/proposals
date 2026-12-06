@@ -424,7 +424,7 @@ section{padding:96px 0}
 @keyframes gshine{0%,60%{background-position:100% 0}100%{background-position:-120% 0}}
 /* 左上から斜めに、手で持ったローラーが塗りつぶし、通ったあとから写真が現れる(1回だけ) */
 .hero .paintcv{position:absolute;inset:0;width:100%;height:100%;z-index:4;pointer-events:none}
-.hero .rollerhand{position:absolute;left:0;top:0;width:436px;height:444px;transform-origin:354px 86px;filter:drop-shadow(0 10px 18px rgba(0,0,0,.35));z-index:5;pointer-events:none;will-change:transform;opacity:0}
+.hero .rollerhand{position:absolute;left:0;top:0;width:326px;height:340px;transform-origin:202px 130px;filter:drop-shadow(0 10px 18px rgba(0,0,0,.35));z-index:5;pointer-events:none;will-change:transform;opacity:0}
 /* 見出しを1行ずつ、塗るように現す */
 .hero.full h1 .l1,.hero.full h1 em,.hero.full h1 .l3{clip-path:inset(0 100% 0 0);animation:paintin 1s cubic-bezier(.6,0,.2,1) forwards}
 .hero.full h1 .l1{animation-delay:12s}

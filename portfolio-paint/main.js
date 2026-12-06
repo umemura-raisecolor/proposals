@@ -63,7 +63,7 @@ if (form) {
   var hero=cv.parentNode,W=hero.clientWidth,H=hero.clientHeight,dpr=Math.min(window.devicePixelRatio||1,2);
   cv.width=W*dpr;cv.height=H*dpr;var g=cv.getContext('2d');g.scale(dpr,dpr);
   g.fillStyle='#000';g.fillRect(0,0,W,H);
-  var small=W<700,Lr=small?122:186,sp=Lr*.78,R2=Math.SQRT1_2;
+  var small=W<700,Lr=small?190:290,sp=Lr*.78,R2=Math.SQRT1_2;
   // 行ごとの経路(x+y=c の斜め線を、左下→右上、右上→左下と往復)
   var pts=[],k=0,c=-20;
   while(c<W+H+Lr){
@@ -79,14 +79,14 @@ if (form) {
   function frame(ts){
     if(start===null)start=ts;
     var e=ts-start-delay;
-    if(e<0){var hx=small?200:450,hy=small?150:210;rh.style.transform='translate('+(hx-354)+'px,'+(hy-86)+'px) scale('+(small?.65:1)+')';requestAnimationFrame(frame);return;}
-    if(e<500){var q=e/500,hx2=small?200:450,hy2=small?150:210;rh.style.transform='translate('+(hx2+(pts[0][0]-hx2)*q-354)+'px,'+(hy2+(pts[0][1]-hy2)*q-86)+'px) scale('+(small?.65:1)+')';requestAnimationFrame(frame);return;}
+    if(e<0){var hx=small?220:560,hy=small?260:300;rh.style.transform='translate('+(hx-202)+'px,'+(hy-130)+'px) scale('+(small?.65:1)+')';requestAnimationFrame(frame);return;}
+    if(e<500){var q=e/500,hx2=small?220:560,hy2=small?260:300;rh.style.transform='translate('+(hx2+(pts[0][0]-hx2)*q-202)+'px,'+(hy2+(pts[0][1]-hy2)*q-130)+'px) scale('+(small?.65:1)+')';requestAnimationFrame(frame);return;}
     e-=500;
     var u=Math.min(1,e/dur),ease=u,cur=pos(total*ease);
     var dx=cur[0]-prev[0],dy=cur[1]-prev[1];
     if(dx||dy){g.save();g.globalCompositeOperation='destination-out';g.lineWidth=Lr;g.lineCap='butt';g.beginPath();g.moveTo(prev[0],prev[1]);g.lineTo(cur[0],cur[1]);g.stroke();g.restore();}
     prev=cur;
-    rh.style.transform='translate('+(cur[0]-354)+'px,'+(cur[1]-86)+'px) scale('+(small?.65:1)+')';
+    rh.style.transform='translate('+(cur[0]-202)+'px,'+(cur[1]-130)+'px) scale('+(small?.65:1)+')';
     if(u<1){requestAnimationFrame(frame);}else{
       g.save();g.globalCompositeOperation='destination-out';g.fillRect(0,0,W,H);g.restore();
       rh.style.transition='opacity .5s';rh.style.opacity=0;
