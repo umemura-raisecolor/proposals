@@ -592,6 +592,9 @@ footer.sw{padding-top:90px}
 #points::after,#service::after,#works::after,#flow::after,#points>.wrap::before,#works>.wrap::before,#service>.wrap::before,#flow>.wrap::before,.contact>.wrap::before,.contact>.wrap::after,.point::after,#story::after,#greeting::after{display:none!important}
 #story::before{display:none!important}
 .gt-circle{background:var(--shu)!important;opacity:.88!important}
+/* big circle straddling story / reason boundary */
+#points::after{display:block!important;left:-110px!important;right:auto!important;top:-170px!important;width:300px!important;height:300px!important;background:#e9965a!important;opacity:.9!important;z-index:3!important;animation:uFloat 9s ease-in-out infinite alternate}
+@media (max-width:900px){#points::after{width:190px;height:190px;top:-110px;left:-40px}}
 </style>
 </head>
 <body>
