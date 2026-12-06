@@ -451,3 +451,19 @@ section{padding:96px 0}
 .hero.full::before{background:linear-gradient(180deg,rgba(22,40,95,0) 45%,rgba(22,40,95,.55) 75%,var(--blue) 100%),linear-gradient(100deg,rgba(10,15,26,.92) 0%,rgba(10,15,26,.78) 45%,rgba(10,15,26,.2) 100%)}
 .hero.full{margin-bottom:-1px}
 .hero.full + .bg-blue{padding-top:40px}
+
+/* ===== セクションのつなぎ目:直線をやめ、斜めに波打つ形でつなぐ ===== */
+.sw{position:relative}
+.sw::before{content:"";position:absolute;left:0;right:0;top:-119px;height:120px;pointer-events:none;background-size:100% 100%;background-repeat:no-repeat;z-index:2}
+.sw-a::before{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1440 160%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M0%2C150 C180%2C170 300%2C100 520%2C112 C760%2C126 900%2C60 1100%2C48 C1260%2C38 1360%2C14 1440%2C0 V160 H0 Z%22 fill=%22%23ffffff%22/%3E%3C/svg%3E")}
+.sw-b::before{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1440 160%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M0%2C0 C90%2C14 190%2C38 340%2C48 C540%2C60 680%2C126 920%2C112 C1140%2C100 1260%2C170 1440%2C150 V160 H0 Z%22 fill=%22%23f3f5f9%22/%3E%3C/svg%3E")}
+.sw-a2::before{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1440 160%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M0%2C120 C240%2C140 380%2C70 640%2C84 C900%2C98 1080%2C40 1260%2C28 C1350%2C22 1410%2C10 1440%2C0 V160 H0 Z%22 fill=%22%23ffffff%22/%3E%3C/svg%3E")}
+.sw-b2::before{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1440 160%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M0%2C0 C30%2C10 90%2C22 180%2C28 C360%2C40 540%2C98 800%2C84 C1060%2C70 1200%2C140 1440%2C120 V160 H0 Z%22 fill=%22%23f3f5f9%22/%3E%3C/svg%3E")}
+.sw-a3::before{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1440 160%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M0%2C160 C200%2C150 340%2C70 600%2C78 C860%2C86 1020%2C30 1200%2C22 C1320%2C16 1400%2C6 1440%2C0 V160 H0 Z%22 fill=%22%2314285e%22/%3E%3C/svg%3E")}
+.sw-a,.sw-a2{padding-top:120px}.sw-b,.sw-b2{padding-top:130px}.sw-a3{padding-top:150px}
+@media (max-width:768px){.sw::before{top:-59px;height:60px}.sw-a,.sw-a2,.sw-b,.sw-b2{padding-top:80px}.sw-a3{padding-top:90px}}
+.sw::before{top:-169px;height:170px}
+section:has(+ .sw){padding-bottom:210px}
+.sw-a,.sw-a2,.sw-b,.sw-b2{padding-top:70px}.sw-a3{padding-top:90px}
+@media (max-width:768px){.sw::before{top:-79px;height:80px}section:has(+ .sw){padding-bottom:110px}.sw-a,.sw-a2,.sw-b,.sw-b2{padding-top:50px}.sw-a3{padding-top:60px}}
+.btn .ar,.ar{display:none!important}
