@@ -45,13 +45,19 @@ nav{background:rgba(255,255,255,.8);padding:8px 22px;border-radius:40px;display:
 .copy{left:48px!important;top:22%!important;line-height:0;width:min(940px,62vw)}
 .copy img{width:100%;display:block;clip-path:inset(0 100% 0 0);animation:wipe 1.6s .3s cubic-bezier(.7,0,.2,1) forwards}
 .slides::after{background:linear-gradient(90deg,rgba(255,255,255,.9),rgba(255,255,255,.5) 55%,transparent 75%)!important}
+.copy{top:21%!important;width:min(900px,60vw)!important}
+.copy img{margin:0}
+.copy .c1{width:92%;animation-delay:.3s}
+.copy .c2{width:100%;margin-top:clamp(24px,3.4vw,50px);animation-delay:1.1s}
+.tags{position:absolute;left:48px;bottom:34px;z-index:6;width:min(620px,46vw);line-height:0;opacity:0;animation:fi 1s 2s forwards}
+.tags img{width:100%}
 </style></head><body>
 <div class="demo">これはデモサイトです(実在の店舗ではありません)</div>
 <header><div class="logo"><img src="img/logo.png" alt="ひだまり整体院"></div><nav><span>当院について</span><span>施術内容</span><span>料金</span><span>初めての方へ</span><span>よくあるご質問</span><span>アクセス</span></nav></header>
 <div class="hero-wrap">
 <section class="hero">
  <div class="slides"><div class="slide on"><img src="img/s1.jpg" alt=""></div><div class="slide"><img src="img/s2.jpg" alt=""></div><div class="slide"><img src="img/s3.jpg" alt=""></div></div>
- <h1 class="copy"><img src="img/copy.png" alt="つらさの理由を丁寧に探し、根本から整えます。肩こり・腰痛・頭痛・産後の骨盤ケア"></h1>
+ <h1 class="copy"><img class="c1" src="img/c1.png" alt="つらさの理由を丁寧に探し"><img class="c2" src="img/c2.png" alt="根本から整えます"></h1><div class="tags"><img src="img/c3.png" alt="肩こり・腰痛・頭痛・産後の骨盤ケア"></div>
  
  <div class="hours"><table><tr><th>診療時間</th><th>月</th><th>火</th><th>水</th><th>木</th><th>金</th><th>土</th><th>日</th></tr><tr><td>9:00〜13:00</td><td>休</td><td><b>●</b></td><td><b>●</b></td><td>休</td><td><b>●</b></td><td><b>●</b></td><td><b>●</b></td></tr><tr><td>15:00〜19:00</td><td>休</td><td><b>●</b></td><td><b>●</b></td><td>休</td><td><b>●</b></td><td><b>●</b></td><td>休</td></tr></table><p>完全予約制です。初めての方は10分前にお越しください。</p></div>
 </section>
