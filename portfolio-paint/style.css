@@ -432,8 +432,9 @@ section{padding:96px 0}
 .hero .roller .st:nth-child(4){top:75%;transform-origin:right;animation:stl .7s 2.5s linear forwards}
 @keyframes stl{to{transform:scaleX(1)}}
 .hero .roller .rl{position:absolute;left:0;top:0;width:34px;height:23%;border-radius:6px;background:linear-gradient(90deg,#e8e8e8,#fff 40%,#c9ced8);box-shadow:0 6px 18px rgba(0,0,0,.45);opacity:0;animation:rlmove 3.3s .4s linear forwards}
-.hero .roller .rl::before{content:"";position:absolute;left:100%;top:-6px;width:28px;height:6px;background:#8a93a6;border-radius:3px}
-.hero .roller .rl::after{content:"";position:absolute;left:calc(100% + 24px);top:-70px;width:8px;height:70px;background:#13294b;border-radius:4px}
+.hero .roller .rl .hand{position:absolute;left:0;bottom:100%;overflow:visible;margin-bottom:-14px}
+.hero .roller .rl::before{display:none;content:"";position:absolute;left:100%;top:-6px;width:28px;height:6px;background:#8a93a6;border-radius:3px}
+.hero .roller .rl::after{display:none;content:"";position:absolute;left:calc(100% + 24px);top:-70px;width:8px;height:70px;background:#13294b;border-radius:4px}
 @keyframes rlmove{
 0%{opacity:1;top:1%;left:0%}
 21%{opacity:1;top:1%;left:calc(100% - 34px)}
