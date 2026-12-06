@@ -445,3 +445,9 @@ section{padding:96px 0}
 .hero.full .since{animation-delay:11.9s}
 .hero.full .lead{animation-delay:13s}
 .hero.full .btns{animation-delay:13.8s}
+
+/* 1枚目と2枚目をひと続きに見せる(オレンジの帯をなくし、写真を下へ溶かす) */
+.hero.full::after{display:none}
+.hero.full::before{background:linear-gradient(180deg,rgba(22,40,95,0) 45%,rgba(22,40,95,.55) 75%,var(--blue) 100%),linear-gradient(100deg,rgba(10,15,26,.92) 0%,rgba(10,15,26,.78) 45%,rgba(10,15,26,.2) 100%)}
+.hero.full{margin-bottom:-1px}
+.hero.full + .bg-blue{padding-top:40px}
