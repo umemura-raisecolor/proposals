@@ -422,6 +422,7 @@ header .wrap{max-width:none;padding:0 4.5vw}
 .sw-a.c-ink::before{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1440 160%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M0%2C150 C180%2C170 300%2C100 520%2C112 C760%2C126 900%2C60 1100%2C48 C1260%2C38 1360%2C14 1440%2C0 V160 H0 Z%22 fill=%22%231f1b17%22/%3E%3C/svg%3E")}
 .sw-a.c-foot::before{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1440 160%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M0%2C150 C180%2C170 300%2C100 520%2C112 C760%2C126 900%2C60 1100%2C48 C1260%2C38 1360%2C14 1440%2C0 V160 H0 Z%22 fill=%22%2315120f%22/%3E%3C/svg%3E")}
 .sw-b.c-white::before{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1440 160%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M0%2C0 C90%2C14 190%2C38 340%2C48 C540%2C60 680%2C126 920%2C112 C1140%2C100 1260%2C170 1440%2C150 V160 H0 Z%22 fill=%22%23fffdf8%22/%3E%3C/svg%3E")}
+.sw-b.c-sand::before{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1440 160%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M0%2C0 C90%2C14 190%2C38 340%2C48 C540%2C60 680%2C126 920%2C112 C1140%2C100 1260%2C170 1440%2C150 V160 H0 Z%22 fill=%22%23fbefd9%22/%3E%3C/svg%3E")}
 .sw-b.c-deep::before{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1440 160%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M0%2C0 C90%2C14 190%2C38 340%2C48 C540%2C60 680%2C126 920%2C112 C1140%2C100 1260%2C170 1440%2C150 V160 H0 Z%22 fill=%22%23efe6d4%22/%3E%3C/svg%3E")}
 .sw-b.c-paper::before{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1440 160%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M0%2C0 C90%2C14 190%2C38 340%2C48 C540%2C60 680%2C126 920%2C112 C1140%2C100 1260%2C170 1440%2C150 V160 H0 Z%22 fill=%22%23f7f2e8%22/%3E%3C/svg%3E")}
 .sw-b.c-ink::before{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1440 160%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M0%2C0 C90%2C14 190%2C38 340%2C48 C540%2C60 680%2C126 920%2C112 C1140%2C100 1260%2C170 1440%2C150 V160 H0 Z%22 fill=%22%231f1b17%22/%3E%3C/svg%3E")}
@@ -476,6 +477,35 @@ footer.sw{padding-top:90px}
 #story .story-photos img:hover{transform:translateY(-6px) rotate(-.6deg)}
 @media (max-width:900px){#story::before{width:380px;height:380px;right:-120px;margin-top:0;top:55%}#story .story-photos img+img{margin-left:0}}
 @media (prefers-reduced-motion:reduce){#story::before,#story::after{animation:none}#story .story h2 span,#story .story p,#story .story-photos img{opacity:1;transform:none;clip-path:none;transition:none}}
+
+/* greeting: colour + motion (matches story) */
+#greeting{position:relative;overflow-x:clip;overflow-y:visible;background:#fbefd9}
+#greeting::after{content:"";position:absolute;right:-190px;top:70px;width:330px;height:330px;border-radius:50%;background:var(--shu);opacity:.85;animation:stFloat 10s ease-in-out infinite alternate}
+.greet-top{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:72px;align-items:center;max-width:1180px}
+.gt-photo{position:relative;padding:0 0 0 34px}
+.gt-circle{position:absolute;left:-10px;bottom:-34px;width:78%;aspect-ratio:1;border-radius:50%;background:#f1b98a;opacity:.8;animation:stFloat 8s ease-in-out infinite alternate;z-index:0}
+.gt-photo img{position:relative;z-index:1;width:100%;height:420px;object-fit:cover;border-radius:var(--radius);clip-path:inset(0 100% 0 0);transition:clip-path 1.3s cubic-bezier(.2,.7,.2,1) .2s,transform .6s ease}
+.gt-photo img:hover{transform:translateY(-6px) rotate(-.6deg)}
+.greet-top.on .gt-photo img{clip-path:inset(0 0 0 0)}
+.gt-body h2{font-family:"Shippori Mincho",serif;font-size:clamp(25px,2.8vw,36px);line-height:1.65;letter-spacing:.06em;margin:6px 0 22px}
+.gt-body h2 span{display:inline-block;white-space:nowrap}
+.gt-body .en{font-family:"Shippori Mincho",serif;color:var(--shu);letter-spacing:.3em;font-size:15px}
+.gt-body h2 span,.gt-body p,.gt-body .btn,.gt-body .en{opacity:0;transform:translateX(34px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.greet-top.on .gt-body .en{opacity:1;transform:none;transition-delay:.3s}
+.greet-top.on .gt-body h2 span:nth-of-type(1){opacity:1;transform:none;transition-delay:.5s}
+.greet-top.on .gt-body h2 span:nth-of-type(2){opacity:1;transform:none;transition-delay:.9s}
+.greet-top.on .gt-body h2 span:nth-of-type(3){opacity:1;transform:none;transition-delay:1.2s}
+.gt-body h2 .accent{color:var(--shu)}
+.greet-top.on .gt-body p{opacity:1;transform:none;transition-delay:1.5s}
+.greet-top.on .gt-body p.gt-name{transition-delay:1.8s}
+.greet-top.on .gt-body .btn{opacity:1;transform:none;transition-delay:2.1s}
+.gt-body .btn{margin-top:26px}
+.gt-name{margin-top:20px;display:flex;align-items:baseline;gap:14px}
+.gt-name small{font-size:15px;color:var(--ink-soft)}
+.gt-name b{font-family:"Shippori Mincho",serif;font-size:28px;letter-spacing:.18em}
+@media (max-width:900px){.greet-top{grid-template-columns:1fr;gap:40px}.gt-photo img{height:300px}.gt-body h2 span{white-space:normal}#greeting::after{width:240px;height:240px}}
+@media (prefers-reduced-motion:reduce){#greeting::after,.gt-circle{animation:none}.gt-photo img,.gt-body *{opacity:1!important;transform:none!important;clip-path:none!important;transition:none!important}}
+.greet-top.reveal{opacity:1;transform:none}
 </style>
 </head>
 <body>
@@ -591,13 +621,17 @@ footer.sw{padding-top:90px}
     <div class="more"><a class="btn btn-dark" href="works.html">施工事例をもっと見る</a></div>
   </div>
 </section>
-<section id="greeting" class="bg-white sw sw-b c-white">
-  <div class="wrap teaser reveal">
-    <img src="img/brush.jpg" alt="イメージ写真">
-    <div>
+<section id="greeting" class="bg-sand sw sw-b c-sand">
+  <div class="wrap greet-top reveal">
+    <div class="gt-photo">
+      <span class="gt-circle"></span>
+      <img src="img/brush.jpg" alt="イメージ写真">
+    </div>
+    <div class="gt-body">
       <span class="en">GREETING</span>
-      <h2>職人の父から、二代目へ。<br>受け継いだ仕事を、丁寧に。</h2>
+      <h2><span>職人の父から、二代目へ。</span><br><span>受け継いだ仕事を、</span><span class="accent">丁寧に。</span></h2>
       <p>創業者である父の姿を見て育ち、二代目としてこの町で塗装を続けています。お客様に支えられて今も仕事ができていることに、いつも感謝しています。</p>
+      <p class="gt-name"><small>代表</small><b>風間 正人</b></p>
       <a class="btn btn-dark" href="greeting.html">代表挨拶を読む</a>
     </div>
   </div>
