@@ -389,6 +389,14 @@ nav a.active{color:var(--shu);border-bottom:2px solid var(--shu);padding-bottom:
 .hero h1 em{background-image:linear-gradient(100deg,#ffd9a0 25%,#fff6e3 50%,#ffd9a0 75%);filter:drop-shadow(0 2px 10px rgba(0,0,0,.55))}
 
 .hero h1 em{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:#ffdca3;filter:none;text-shadow:0 2px 16px rgba(0,0,0,.65),0 0 3px rgba(0,0,0,.4);animation:hpaint 1.3s 4.1s cubic-bezier(.6,0,.2,1) forwards}
+
+/* 人物の体の下端を、ファーストビューの下端にぴったり合わせる(浮いて見えないように) */
+.hero{align-items:stretch}
+.hero .wrap{align-self:stretch;display:grid;align-items:end}
+.hero .hero-text{align-self:center}
+.hero-person{align-self:end;margin-bottom:0;min-height:0}
+.hero-person img{margin-bottom:-2px;width:min(600px,100%)}
+.hp-circle{bottom:90px}
 </style>
 </head>
 <body>
