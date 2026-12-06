@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>ひだまり整体院｜見本市の整体院(制作見本)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+@property --r{syntax:"<length>";inherits:false;initial-value:0px}
+:root{--ink:#1d2a24;--soft:#3d5247;--green:#3f8f6b;--green-d:#2d6b50;--mint:#e6f3ea;--cream:#f7fbf4;--gold:#c9a24a}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN",Meiryo,sans-serif;color:var(--ink);background:var(--cream);line-height:1.8}
+.demo-bar{background:var(--ink);color:#dcebe2;font-size:14px;text-align:center;padding:8px 16px;line-height:1.6}
+header{background:rgba(247,251,244,.96);border-bottom:1px solid #d9e8dd;position:sticky;top:0;z-index:20}
+header .in{display:flex;align-items:center;justify-content:space-between;padding:12px 4.5vw;gap:20px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.logo i{width:46px;height:46px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font:700 22px "Shippori Mincho",serif;font-style:normal}
+.logo b{display:block;font:700 26px "Shippori Mincho",serif;letter-spacing:.1em;line-height:1.2}
+.logo small{font-size:13.5px;color:var(--soft)}
+nav{display:flex;gap:30px;font-weight:700;font-size:17px}
+nav a{color:var(--ink);text-decoration:none;padding:6px 0}
+nav a.on{color:var(--green-d);border-bottom:2px solid var(--green)}
+.tel{text-align:right;line-height:1.35}
+.tel b{display:block;font:700 28px "Zen Kaku Gothic New";color:var(--green-d);letter-spacing:.04em}
+.tel small{font-size:13px;color:var(--soft)}
+.hero{position:relative;overflow:hidden;min-height:max(640px,calc(100vh - 110px));display:flex;align-items:stretch;background:linear-gradient(115deg,#f7fbf4 0%,#e3f2e7 55%,#cfe8d8 100%)}
+.hero::before{content:"";position:absolute;inset:0;z-index:6;pointer-events:none;background:radial-gradient(circle at 50% 50%,transparent var(--r),#000 calc(var(--r) + 2px));--r:22px;animation:iris 3.4s .6s cubic-bezier(.55,0,.25,1) forwards}
+@keyframes iris{0%{--r:22px}10%{--r:30px}20%{--r:22px}32%{--r:34px}100%{--r:1500px}}
+.hero .wrap{min-height:max(640px,calc(100vh - 110px));position:relative;z-index:2;width:100%;padding:0 4.5vw;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:20px;align-items:end}
+.hero-text{align-self:center;padding:60px 0 72px;min-width:0}
+.tag{display:inline-block;border:1px solid var(--green);color:var(--green-d);font-size:16px;letter-spacing:.2em;padding:7px 20px;margin-bottom:24px;background:rgba(255,255,255,.6)}
+.hero h1{font:800 clamp(30px,3.7vw,68px)/1.45 "Shippori Mincho",serif;letter-spacing:.07em;color:var(--ink);white-space:nowrap}
+.hero h1 em{font-style:normal;color:var(--green-d)}
+.hero p.lead{margin-top:22px;font-size:clamp(17px,1.35vw,22px);color:var(--soft);line-height:2;max-width:34em}
+.badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px;list-style:none}
+.badges li{background:#fff;border:1px solid #cfe3d5;border-radius:99px;padding:6px 18px;font-size:16px;font-weight:700;color:var(--green-d)}
+.cta{display:flex;gap:16px;margin-top:32px;flex-wrap:wrap}
+.btn{display:inline-block;padding:18px 34px;font-size:19px;font-weight:700;text-decoration:none;border-radius:6px}
+.btn-main{background:var(--green);color:#fff;box-shadow:0 8px 20px rgba(63,143,107,.3)}
+.btn-sub{background:#fff;color:var(--green-d);border:2px solid var(--green)}
+.hero-person{position:relative;align-self:end;display:flex;justify-content:center}
+.hp-circle{position:absolute;left:62%;bottom:70px;transform:translateX(-50%);width:min(560px,92%);aspect-ratio:1;border-radius:50%;background:var(--green)}
+.hero-person img{position:relative;height:max(600px,calc(100vh - 140px));width:auto;max-width:100%;object-fit:contain;object-position:bottom;display:block;margin-bottom:-2px;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 14%);mask-image:linear-gradient(90deg,transparent 0,#000 14%)}
+/* motion after the opening */
+.hero-text>*{opacity:0;transform:translateX(-34px);animation:in 1.1s cubic-bezier(.2,.7,.2,1) forwards}
+.tag{animation-delay:3.6s}.hero h1{animation-delay:4.0s}.lead{animation-delay:4.6s}.badges{animation-delay:5.0s}.cta{animation-delay:5.4s}
+@keyframes in{to{opacity:1;transform:none}}
+.hp-circle{transform:translateX(-50%) scale(.2);opacity:0;animation:pop 1.6s cubic-bezier(.2,.8,.2,1) 3.3s forwards}
+@keyframes pop{to{transform:translateX(-50%) scale(1);opacity:1}}
+.hero-person img{opacity:0;transform:translateY(40px);animation:rise 1.4s cubic-bezier(.2,.7,.2,1) 3.8s forwards}
+@keyframes rise{to{opacity:1;transform:none}}
+.btn-main{animation:in 1s ease 5.4s both}
+@media (max-width:900px){.hero-person img{height:auto;width:min(420px,100%)}.hero .wrap{grid-template-columns:1fr;min-height:0}.hero h1{white-space:normal}nav{display:none}.hero-text{padding:50px 0 10px}.hp-circle{width:80%}}
+@media (prefers-reduced-motion:reduce){.hero::before{display:none}.hero-text>*,.hp-circle,.hero-person img{animation:none;opacity:1;transform:none}.hp-circle{transform:translateX(-50%)}}
+</style>
+</head>
+<body>
+<div class="demo-bar">このページは、架空の整体院のサイトです。制作見本(デモサイト)です(作成:合同会社ライズカラー／写真はイメージです)</div>
+<header><div class="in">
+  <a class="logo" href="#"><i>陽</i><span><b>ひだまり整体院</b><small>見本市の整体院</small></span></a>
+  <nav><a class="on" href="#">TOP</a><a href="#">初めての方へ</a><a href="#">施術メニュー</a><a href="#">料金</a><a href="#">院長紹介</a><a href="#">アクセス</a></nav>
+  <div class="tel"><b>03-0000-0000</b><small>9:00〜20:00(水・日定休)</small></div>
+</div></header>
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-text">
+      <span class="tag">見本駅から徒歩3分・完全予約制</span>
+      <h1>からだの声を、<br><em>ゆっくり</em>聴く整体。</h1>
+      <p class="lead">初めての方も安心してください。丁寧なお話と検査から始めて、つらさの原因をいっしょに探します。</p>
+      <ul class="badges"><li>初回カウンセリング30分</li><li>国家資格者が施術</li><li>骨盤・肩こり・腰痛</li><li>当日予約OK</li></ul>
+      <div class="cta"><a class="btn btn-main" href="#">WEBで予約する</a><a class="btn btn-sub" href="#">電話で相談する</a></div>
+    </div>
+    <div class="hero-person"><span class="hp-circle"></span><img src="img/person.png" alt="施術イメージ" width="1000" height="1250"></div>
+  </div>
+</section>
+</body>
+</html>
