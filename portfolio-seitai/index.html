@@ -52,14 +52,14 @@ nav{background:rgba(255,255,255,.8);padding:8px 22px;border-radius:40px;display:
 <section class="hero">
  <div class="slides"><div class="slide on"><img src="img/s1.jpg" alt=""></div><div class="slide"><img src="img/s2.jpg" alt=""></div><div class="slide"><img src="img/s3.jpg" alt=""></div></div>
  <h1 class="copy"><img src="img/copy.png" alt="つらさの理由を丁寧に探し、根本から整えます。肩こり・腰痛・頭痛・産後の骨盤ケア"></h1>
- <div class="dots"><i class="on"></i><i></i><i></i></div>
+ 
  <div class="hours"><table><tr><th>診療時間</th><th>月</th><th>火</th><th>水</th><th>木</th><th>金</th><th>土</th><th>日</th></tr><tr><td>9:00〜13:00</td><td>休</td><td><b>●</b></td><td><b>●</b></td><td>休</td><td><b>●</b></td><td><b>●</b></td><td><b>●</b></td></tr><tr><td>15:00〜19:00</td><td>休</td><td><b>●</b></td><td><b>●</b></td><td>休</td><td><b>●</b></td><td><b>●</b></td><td>休</td></tr></table><p>完全予約制です。初めての方は10分前にお越しください。</p></div>
 </section>
 <div class="chips"><div><span>肩こり</span><span>腰痛</span><span>頭痛</span><span>首の痛み</span><span>産後の骨盤</span><span>猫背</span><span>ひざの違和感</span><span>眠りが浅い</span><span>肩こり</span><span>腰痛</span><span>頭痛</span><span>首の痛み</span><span>産後の骨盤</span><span>猫背</span><span>ひざの違和感</span><span>眠りが浅い</span></div></div>
 </div>
 <a class="fab a"><em>予約</em>Web予約</a><a class="fab b"><em>TEL</em>電話する</a>
 <script>
-const s=[...document.querySelectorAll('.slide')],d=[...document.querySelectorAll('.dots i')];let n=0;
+const d=[];const s=[...document.querySelectorAll('.slide')];let n=0;
 function go(i){n=i;s.forEach((e,k)=>e.classList.toggle('on',k==i));d.forEach((e,k)=>e.classList.toggle('on',k==i))}
 d.forEach((e,k)=>e.onclick=()=>go(k));setInterval(()=>go((n+1)%3),5500);
 </script></body></html>
