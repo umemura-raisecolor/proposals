@@ -73,7 +73,7 @@ if (form) {
   }
   var segs=[],total=0;
   for(var i=1;i<pts.length;i++){var dx=pts[i][0]-pts[i-1][0],dy=pts[i][1]-pts[i-1][1],l=Math.hypot(dx,dy);segs.push([pts[i-1],pts[i],l]);total+=l;}
-  var dur=3600,delay=400,start=null,done=0,prev=pts[0];
+  var dur=7200,delay=400,start=null,done=0,prev=pts[0];
   rh.style.opacity=1;
   function pos(d){var a=0;for(var i=0;i<segs.length;i++){if(d<=a+segs[i][2]||i==segs.length-1){var t=Math.min(1,(d-a)/(segs[i][2]||1)),p=segs[i][0],q=segs[i][1];return [p[0]+(q[0]-p[0])*t,p[1]+(q[1]-p[1])*t];}a+=segs[i][2];}}
   function frame(ts){
