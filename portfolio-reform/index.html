@@ -441,6 +441,11 @@ section:has(+ .sw),.hero-text{padding-bottom:190px}
 .hero-text{padding-bottom:190px!important}
 footer.sw{padding-top:90px}
 @media (max-width:768px){.sw::before{top:-69px;height:70px}.sw{padding-top:50px}section:has(+ .sw){padding-bottom:100px}.hero-text{padding-bottom:90px!important}}
+
+/* ファーストビューの下端は波で削らず、全体をそのまま見せる */
+.hero-text{padding-bottom:72px!important}
+#story{padding-top:110px}
+@media (max-width:768px){.hero-text{padding-bottom:40px!important}#story{padding-top:70px}}
 </style>
 </head>
 <body>
@@ -475,7 +480,7 @@ footer.sw{padding-top:90px}
     <div class="hero-person" aria-hidden="true"><span class="hp-circle"></span><img src="img/person.png" alt=""></div>
   </div>
 </div>
-<section id="story" class="bg-white sw sw-b c-white">
+<section id="story" class="bg-white">
   <div class="wrap story reveal">
     <div>
       <h2><span>「お宅は丁寧だから」と</span><br><span>言っていただける仕事を、</span><br><span class="accent">当たり前に。</span></h2>
