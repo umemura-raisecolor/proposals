@@ -588,6 +588,8 @@ footer.sw{padding-top:90px}
 @media (max-width:900px){#points::after,#service::after,#works::after,#flow::after{width:220px;height:220px}#points>.wrap::before,#works>.wrap::before,#service>.wrap::before,#flow>.wrap::before,.contact>.wrap::before,.contact>.wrap::after{display:none}.point.reveal,.point.reveal:nth-child(even){transform:translateY(30px)}}
 @media (prefers-reduced-motion:reduce){#points::after,#service::after,#works::after,#flow::after,.wrap::before,.wrap::after{animation:none!important}.sec-head h2,.sec-head .en,.sec-head p,.flow li,.contact-card,.point.reveal,.svc-card.reveal{opacity:1!important;transform:none!important;clip-path:none!important;transition:none!important}}
 .case-body .voice{border-left:0;background:#fde4d2;border-radius:10px}
+/* fewer circles: keep only hero 日の丸, story red, greeting photo circle */
+#points::after,#service::after,#works::after,#flow::after,#points>.wrap::before,#works>.wrap::before,#service>.wrap::before,#flow>.wrap::before,.contact>.wrap::before,.contact>.wrap::after,.point::after,#story::after,#greeting::after{display:none!important}
 </style>
 </head>
 <body>
