@@ -448,6 +448,10 @@ footer.sw{padding-top:90px}
 @media (max-width:768px){.hero-text{padding-bottom:40px!important}#story{padding-top:70px}}
 .hero{min-height:max(620px,calc(100vh - 100px))!important;min-height:max(620px,calc(100svh - 100px))!important}
 @media (max-width:900px){.hero{min-height:0!important}}
+.contact{position:relative;overflow:hidden}
+.contact::after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:linear-gradient(90deg,rgba(21,18,15,.35),rgba(31,27,23,.82) 35%,rgba(31,27,23,.82) 65%,rgba(21,18,15,.35)),url(img/brush.jpg) left center/50% auto no-repeat,url(img/house4.jpg) right center/50% auto no-repeat;opacity:.22;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 22%,#000 78%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 22%,#000 78%,transparent 100%)}
+.contact>.wrap{position:relative;z-index:1}
+@media (max-width:768px){.contact::after{background:linear-gradient(rgba(31,27,23,.7),rgba(31,27,23,.7)),url(img/house4.jpg) center/cover no-repeat}}
 </style>
 </head>
 <body>
