@@ -410,6 +410,37 @@ header .wrap{max-width:none;padding:0 4.5vw}
 .hero h1{font-size:clamp(30px,3.8vw,76px)}
 .hero-person img{width:min(720px,100%)}
 .hp-circle{width:min(560px,92%);left:70%;bottom:80px}
+
+/* 閃光(ピカッ)はやめる */
+.hero-img::after{display:none!important}
+/* ===== セクションのつなぎ目:ぶつ切りの直線をやめ、斜めに波打つ形でつなぐ ===== */
+.sw{position:relative}
+.sw::before{content:"";position:absolute;left:0;right:0;top:-149px;height:150px;pointer-events:none;background-size:100% 100%;background-repeat:no-repeat;z-index:2}
+.sw-a.c-white::before{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1440 160%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M0%2C150 C180%2C170 300%2C100 520%2C112 C760%2C126 900%2C60 1100%2C48 C1260%2C38 1360%2C14 1440%2C0 V160 H0 Z%22 fill=%22%23fffdf8%22/%3E%3C/svg%3E")}
+.sw-a.c-deep::before{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1440 160%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M0%2C150 C180%2C170 300%2C100 520%2C112 C760%2C126 900%2C60 1100%2C48 C1260%2C38 1360%2C14 1440%2C0 V160 H0 Z%22 fill=%22%23efe6d4%22/%3E%3C/svg%3E")}
+.sw-a.c-paper::before{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1440 160%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M0%2C150 C180%2C170 300%2C100 520%2C112 C760%2C126 900%2C60 1100%2C48 C1260%2C38 1360%2C14 1440%2C0 V160 H0 Z%22 fill=%22%23f7f2e8%22/%3E%3C/svg%3E")}
+.sw-a.c-ink::before{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1440 160%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M0%2C150 C180%2C170 300%2C100 520%2C112 C760%2C126 900%2C60 1100%2C48 C1260%2C38 1360%2C14 1440%2C0 V160 H0 Z%22 fill=%22%231f1b17%22/%3E%3C/svg%3E")}
+.sw-a.c-foot::before{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1440 160%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M0%2C150 C180%2C170 300%2C100 520%2C112 C760%2C126 900%2C60 1100%2C48 C1260%2C38 1360%2C14 1440%2C0 V160 H0 Z%22 fill=%22%2315120f%22/%3E%3C/svg%3E")}
+.sw-b.c-white::before{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1440 160%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M0%2C0 C90%2C14 190%2C38 340%2C48 C540%2C60 680%2C126 920%2C112 C1140%2C100 1260%2C170 1440%2C150 V160 H0 Z%22 fill=%22%23fffdf8%22/%3E%3C/svg%3E")}
+.sw-b.c-deep::before{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1440 160%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M0%2C0 C90%2C14 190%2C38 340%2C48 C540%2C60 680%2C126 920%2C112 C1140%2C100 1260%2C170 1440%2C150 V160 H0 Z%22 fill=%22%23efe6d4%22/%3E%3C/svg%3E")}
+.sw-b.c-paper::before{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1440 160%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M0%2C0 C90%2C14 190%2C38 340%2C48 C540%2C60 680%2C126 920%2C112 C1140%2C100 1260%2C170 1440%2C150 V160 H0 Z%22 fill=%22%23f7f2e8%22/%3E%3C/svg%3E")}
+.sw-b.c-ink::before{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1440 160%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M0%2C0 C90%2C14 190%2C38 340%2C48 C540%2C60 680%2C126 920%2C112 C1140%2C100 1260%2C170 1440%2C150 V160 H0 Z%22 fill=%22%231f1b17%22/%3E%3C/svg%3E")}
+.sw-b.c-foot::before{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1440 160%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M0%2C0 C90%2C14 190%2C38 340%2C48 C540%2C60 680%2C126 920%2C112 C1140%2C100 1260%2C170 1440%2C150 V160 H0 Z%22 fill=%22%2315120f%22/%3E%3C/svg%3E")}
+.sw-a2.c-white::before{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1440 160%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M0%2C120 C240%2C140 380%2C70 640%2C84 C900%2C98 1080%2C40 1260%2C28 C1350%2C22 1410%2C10 1440%2C0 V160 H0 Z%22 fill=%22%23fffdf8%22/%3E%3C/svg%3E")}
+.sw-a2.c-deep::before{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1440 160%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M0%2C120 C240%2C140 380%2C70 640%2C84 C900%2C98 1080%2C40 1260%2C28 C1350%2C22 1410%2C10 1440%2C0 V160 H0 Z%22 fill=%22%23efe6d4%22/%3E%3C/svg%3E")}
+.sw-a2.c-paper::before{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1440 160%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M0%2C120 C240%2C140 380%2C70 640%2C84 C900%2C98 1080%2C40 1260%2C28 C1350%2C22 1410%2C10 1440%2C0 V160 H0 Z%22 fill=%22%23f7f2e8%22/%3E%3C/svg%3E")}
+.sw-a2.c-ink::before{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1440 160%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M0%2C120 C240%2C140 380%2C70 640%2C84 C900%2C98 1080%2C40 1260%2C28 C1350%2C22 1410%2C10 1440%2C0 V160 H0 Z%22 fill=%22%231f1b17%22/%3E%3C/svg%3E")}
+.sw-a2.c-foot::before{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1440 160%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M0%2C120 C240%2C140 380%2C70 640%2C84 C900%2C98 1080%2C40 1260%2C28 C1350%2C22 1410%2C10 1440%2C0 V160 H0 Z%22 fill=%22%2315120f%22/%3E%3C/svg%3E")}
+.sw-b2.c-white::before{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1440 160%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M0%2C0 C30%2C10 90%2C22 180%2C28 C360%2C40 540%2C98 800%2C84 C1060%2C70 1200%2C140 1440%2C120 V160 H0 Z%22 fill=%22%23fffdf8%22/%3E%3C/svg%3E")}
+.sw-b2.c-deep::before{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1440 160%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M0%2C0 C30%2C10 90%2C22 180%2C28 C360%2C40 540%2C98 800%2C84 C1060%2C70 1200%2C140 1440%2C120 V160 H0 Z%22 fill=%22%23efe6d4%22/%3E%3C/svg%3E")}
+.sw-b2.c-paper::before{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1440 160%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M0%2C0 C30%2C10 90%2C22 180%2C28 C360%2C40 540%2C98 800%2C84 C1060%2C70 1200%2C140 1440%2C120 V160 H0 Z%22 fill=%22%23f7f2e8%22/%3E%3C/svg%3E")}
+.sw-b2.c-ink::before{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1440 160%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M0%2C0 C30%2C10 90%2C22 180%2C28 C360%2C40 540%2C98 800%2C84 C1060%2C70 1200%2C140 1440%2C120 V160 H0 Z%22 fill=%22%231f1b17%22/%3E%3C/svg%3E")}
+.sw-b2.c-foot::before{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1440 160%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M0%2C0 C30%2C10 90%2C22 180%2C28 C360%2C40 540%2C98 800%2C84 C1060%2C70 1200%2C140 1440%2C120 V160 H0 Z%22 fill=%22%2315120f%22/%3E%3C/svg%3E")}
+.sw{padding-top:70px}
+section:has(+ .sw),.hero-text{padding-bottom:190px}
+.hero-text{padding-bottom:190px!important}
+footer.sw{padding-top:90px}
+@media (max-width:768px){.sw::before{top:-69px;height:70px}.sw{padding-top:50px}section:has(+ .sw){padding-bottom:100px}.hero-text{padding-bottom:90px!important}}
 </style>
 </head>
 <body>
@@ -444,7 +475,7 @@ header .wrap{max-width:none;padding:0 4.5vw}
     <div class="hero-person" aria-hidden="true"><span class="hp-circle"></span><img src="img/person.png" alt=""></div>
   </div>
 </div>
-<section id="story" class="bg-white">
+<section id="story" class="bg-white sw sw-b c-white">
   <div class="wrap story reveal">
     <div>
       <h2><span>「お宅は丁寧だから」と</span><br><span>言っていただける仕事を、</span><br><span class="accent">当たり前に。</span></h2>
@@ -457,7 +488,7 @@ header .wrap{max-width:none;padding:0 4.5vw}
     </div>
   </div>
 </section>
-<section id="points" class="bg-deep">
+<section id="points" class="bg-deep sw sw-a c-deep">
   <div class="wrap">
     <div class="sec-head reveal">
       <span class="en">REASON</span>
@@ -483,14 +514,14 @@ header .wrap{max-width:none;padding:0 4.5vw}
     </div>
   </div>
 </section>
-<section id="service" class="bg-white">
+<section id="service" class="bg-white sw sw-b2 c-white">
   <div class="wrap">
     <div class="sec-head reveal"><span class="en">SERVICE</span><h2>事業案内</h2><p>建物の状態とご要望をよくうかがって、最適な塗料・工法をご提案します。</p></div>
     <div class="svc-cards"><a class="svc-card reveal" href="business.html#outer"><img src="img/house1.jpg" alt="外壁塗装の施工後"><div><span class="tag">OUTER WALL</span><h3>外壁塗装</h3><p>最長10年保証と年1回の無料点検で、工事のあとも安心。</p><span class="from">50万円〜</span></div></a><a class="svc-card reveal" href="business.html#roof"><img src="img/brush.jpg" alt="屋根塗装の施工後"><div><span class="tag">ROOF</span><h3>屋根塗装</h3><p>遮熱・断熱塗料で、夏の暑さ対策にも。</p><span class="from">20万円〜</span></div></a><a class="svc-card reveal" href="business.html#waterproof"><img src="img/hero.jpg" alt="防水工事の施工後"><div><span class="tag">WATERPROOF</span><h3>防水工事</h3><p>雨漏りを防ぐ防水も、漏れてからの止水も。</p><span class="from">12万円〜</span></div></a><a class="svc-card reveal" href="business.html#onepoint"><img src="img/waterproof2.jpg" alt="ワンポイント塗装の施工後"><div><span class="tag">ONE POINT</span><h3>ワンポイント塗装</h3><p>お風呂・トイレ・門扉など1か所だけでも。</p><span class="from">1,000円〜</span></div></a></div>
     <div class="more"><a class="btn btn-dark" href="business.html">事業案内をくわしく見る</a></div>
   </div>
 </section>
-<section id="works">
+<section id="works" class="sw sw-a2 c-paper">
   <div class="wrap">
     <div class="sec-head reveal"><span class="en">WORKS</span><h2>施工事例</h2><p>見本市周辺を中心に、地域の住まいを手がけています。</p></div>
     <div class="cases"><article class="case reveal">
@@ -525,7 +556,7 @@ header .wrap{max-width:none;padding:0 4.5vw}
     <div class="more"><a class="btn btn-dark" href="works.html">施工事例をもっと見る</a></div>
   </div>
 </section>
-<section id="greeting" class="bg-white">
+<section id="greeting" class="bg-white sw sw-b c-white">
   <div class="wrap teaser reveal">
     <img src="img/brush.jpg" alt="イメージ写真">
     <div>
@@ -536,7 +567,7 @@ header .wrap{max-width:none;padding:0 4.5vw}
     </div>
   </div>
 </section>
-<section id="flow" >
+<section id="flow" class="sw sw-a c-paper" >
   <div class="wrap">
     <div class="sec-head reveal">
       <span class="en">FLOW</span>
@@ -551,7 +582,7 @@ header .wrap{max-width:none;padding:0 4.5vw}
     </ol>
   </div>
 </section>
-<section id="contact" class="contact">
+<section id="contact" class="contact sw sw-b2 c-ink">
   <div class="wrap">
     <div class="sec-head reveal">
       <span class="en" style="color:#f0c9a6">CONTACT</span>
@@ -574,7 +605,7 @@ header .wrap{max-width:none;padding:0 4.5vw}
   </div>
 </section>
 </main>
-<footer>
+<footer class="sw sw-a2 c-foot">
   <div class="wrap">
     <div class="foot">
       <div>
@@ -583,7 +614,7 @@ header .wrap{max-width:none;padding:0 4.5vw}
       </div>
       <ul><li><a href="index.html">TOP</a></li><li><a href="business.html">事業案内</a></li><li><a href="works.html">施工事例</a></li><li><a href="greeting.html">代表挨拶</a></li><li><a href="company.html">会社案内</a></li><li><a href="contact.html">お問い合わせ</a></li></ul>
     </div>
-    <p class="copy">© Matanobiso All Rights Reserved.</p>
+    <p class="copy">© Kazama Paint Studio (sample)</p>
   </div>
 </footer>
 <div class="sp-bar">
