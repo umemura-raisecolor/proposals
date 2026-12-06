@@ -397,6 +397,19 @@ nav a.active{color:var(--shu);border-bottom:2px solid var(--shu);padding-bottom:
 .hero-person{align-self:end;margin-bottom:0;min-height:0}
 .hero-person img{margin-bottom:-2px;width:min(600px,100%)}
 .hp-circle{bottom:90px}
+
+/* 左右の余白を小さくして、画面いっぱいに大胆に使う */
+.hero .wrap{max-width:none;width:100%;padding:0 4.5vw;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr)}
+.hero h1{font-size:clamp(30px,4.3vw,84px)}
+.hero p.lead{max-width:none;width:min(100%,46vw)}
+.hero-person img{width:min(780px,100%);margin-right:-2vw}
+.hp-circle{width:min(620px,96%);left:68%;bottom:110px}
+@media (max-width:900px){.hero .wrap{padding:0 20px}.hero-person img{width:min(430px,100%);margin-right:0}.hp-circle{width:min(380px,90%);left:60%;bottom:60px}.hero p.lead{width:100%}}
+
+header .wrap{max-width:none;padding:0 4.5vw}
+.hero h1{font-size:clamp(30px,3.8vw,76px)}
+.hero-person img{width:min(720px,100%)}
+.hp-circle{width:min(560px,92%);left:70%;bottom:80px}
 </style>
 </head>
 <body>
